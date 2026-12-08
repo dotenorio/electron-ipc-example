@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      dev-tools:
+        patterns: [electron, eslint, neostandard, playwright]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

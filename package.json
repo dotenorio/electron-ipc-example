@@ -1,31 +1,37 @@
 {
   "name": "electron-ipc-example",
-  "version": "1.0.0",
-  "description": "A ipcMain & ipcRenderer Electron example application",
+  "version": "2.0.0",
+  "description": "The four Electron IPC patterns (send, invoke, sendSync and main-to-renderer) with a secure preload and contextBridge",
   "main": "main.js",
+  "private": true,
   "scripts": {
-    "start": "electron ."
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/electron/electron-ipc-example.git"
+    "start": "electron .",
+    "test": "node --test --test-concurrency=1",
+    "lint": "eslint ."
   },
   "keywords": [
     "Electron",
     "ipc",
     "ipcMain",
     "ipcRenderer",
-    "example"
+    "example",
+    "contextBridge",
+    "preload"
   ],
   "author": "dotenorio",
   "license": "CC0-1.0",
-  "devDependencies": {
-    "electron": "^9.4.0",
-    "standard": "^12.0.1"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dotenorio/electron-ipc-example.git"
   },
   "bugs": {
-    "url": "https://github.com/electron/electron-ipc-example/issues"
+    "url": "https://github.com/dotenorio/electron-ipc-example/issues"
   },
-  "homepage": "https://github.com/electron/electron-ipc-example#readme",
-  "dependencies": {}
+  "homepage": "https://github.com/dotenorio/electron-ipc-example#readme",
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "eslint": "^10.16.0",
+    "neostandard": "^0.14.2",
+    "playwright": "^1.65.2"
+  }
 }
