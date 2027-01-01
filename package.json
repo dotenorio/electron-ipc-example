@@ -29,9 +29,9 @@
   },
   "homepage": "https://github.com/dotenorio/electron-ipc-example#readme",
   "devDependencies": {
-    "electron": "^45.6.1",
-    "eslint": "^10.16.0",
+    "electron": "^45.8.2",
+    "eslint": "^10.17.0",
     "neostandard": "^0.14.2",
-    "playwright": "^1.65.2"
+    "playwright": "^1.66.1"
   }
 }
